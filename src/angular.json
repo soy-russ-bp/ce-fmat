@@ -1,0 +1,17 @@
+{
+ "$schema":"./node_modules/@angular/cli/lib/config/schema.json","version":1,
+ "newProjectRoot":"projects",
+ "projects":{"ce-fmat-portal":{"projectType":"application","root":"","sourceRoot":"src","prefix":"ce",
+ "architect":{"build":{"builder":"@angular/build:application","options":{
+ "outputPath":"dist/ce-fmat-portal","index":"src/index.html","browser":"src/main.ts",
+ "polyfills":["zone.js"],"tsConfig":"tsconfig.app.json","inlineStyleLanguage":"scss",
+ "assets":["public"],"styles":["src/styles.scss"],"server":"src/main.server.ts",
+ "outputMode":"server","ssr":{"entry":"src/server.ts"}},
+ "configurations":{"production":{"optimization":true,"outputHashing":"all","sourceMap":false},
+ "development":{"optimization":false,"extractLicenses":false,"sourceMap":true}},
+ "defaultConfiguration":"production"},
+ "serve":{"builder":"@angular/build:dev-server","configurations":{
+ "production":{"buildTarget":"ce-fmat-portal:build:production"},
+ "development":{"buildTarget":"ce-fmat-portal:build:development"}},
+ "defaultConfiguration":"development"}}}}
+}
